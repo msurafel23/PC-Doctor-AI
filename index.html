@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="am" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC-Doctor AI — AI-Powered PC Diagnostic &amp; Auto-Fix | Ethiopia</title>
+  <meta name="description"
+        content="PC-Doctor AI is an AI-powered Windows PC diagnostic and self-healing agent built for Ethiopia. 6-point system scan, software/hardware fault detection, 1-click auto-fix. Free download." />
+  <meta property="og:title"       content="PC-Doctor AI — AI-Powered PC Diagnostic &amp; Auto-Fix" />
+  <meta property="og:description" content="Scan, diagnose, and auto-heal your Windows PC. No technician needed. Made in Ethiopia." />
+  <meta property="og:type"        content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wdth,wght@75,400;75,700;75,800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#hero" class="nav-brand" style="text-decoration:none">
+      <span class="icon">🩺</span>
+      <span>PC-Doctor AI</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#features" data-key="nav-features">ባህሪያት</a></li>
+      <li><a href="#how"      data-key="nav-how">እንዴት ይሰራል</a></li>
+      <li><a href="#pricing"  data-key="nav-pricing">ዋጋ</a></li>
+      <li><a href="#faq"      data-key="nav-faq">ጥያቄዎች</a></li>
+    </ul>
+
+    <div style="display:flex;align-items:center;gap:12px">
+      <!-- Language toggle -->
+      <div id="lang-toggle">
+        <button class="lang-btn active" data-lang="am">አማርኛ</button>
+        <button class="lang-btn"        data-lang="en">English</button>
+      </div>
+      <!-- Download CTA -->
+      <a href="downloads/PC_Doctor_AI.exe" download class="btn btn-primary btn-sm" data-key="nav-download">⬇ አውርድ</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section id="hero">
+  <div class="container">
+    <p class="hero-badge" data-key="hero-badge">🇪🇹 Made in Ethiopia · Windows 10/11 · AI-Powered</p>
+
+    <h1>
+      <span data-key="hero-h1-1">በሰው ሰራሽ አስተውሎት የሚመራ</span><br />
+      <span class="text-accent" data-key="hero-h1-2">የኮምፒውተር ችግር መመርመሪያ</span><br />
+      <span data-key="hero-h1-3">እና ራስ-ሰር መጠገኛ</span>
+    </h1>
+
+    <p class="hero-sub" data-key="hero-sub">
+      ያለ ቴክኒሺያን ፣ ያለ ኢንተርኔት — ኮምፒውተርዎን ይፈትሹ ፤ ችግሮቹን በራስ-ሰር ያስተካክሉ።
+    </p>
+
+    <div class="hero-actions">
+      <a href="downloads/PC_Doctor_AI.exe" download class="btn btn-primary btn-lg" data-key="hero-dl-btn">
+        ⬇️ PC_Doctor_AI.exe አውርድ (ነፃ v1.0)
+      </a>
+      <button class="btn btn-outline btn-lg open-modal" data-plan="pro" data-key="hero-pro-btn">
+        🚀 PRO ይግዙ
+      </button>
+    </div>
+
+    <p class="text-muted" style="font-size:.82rem;margin-top:-10px;margin-bottom:40px"
+       data-key="hero-dl-note">Windows 10/11 · 47 MB · ምንም ምዝገባ አያስፈልግም</p>
+
+    <div class="hero-stats">
+      <div class="stat-item reveal">
+        <div class="stat-num" data-key="stat-1-num">6</div>
+        <div class="stat-lbl" data-key="stat-1-lbl">ምርመራ ነጥቦች</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-key="stat-2-num">100%</div>
+        <div class="stat-lbl" data-key="stat-2-lbl">ያለ ምላሽ</div>
+      </div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-key="stat-3-num">Offline</div>
+        <div class="stat-lbl" data-key="stat-3-lbl">ያለ ኢንተርኔት</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FEATURES ══════════════════ -->
+<section id="features" class="section">
+  <div class="container text-center">
+    <p class="section-label" data-key="sec-features-lbl">ምን ያደርጋል</p>
+    <h2 class="section-title" data-key="sec-features-title">ሁሉም በአንድ ቦታ — ሰፊ የሥርዓት ጤና ምርመራ</h2>
+    <p class="section-sub"   data-key="sec-features-sub">ፍተሻ፣ ምርምር እና ማስተካከያ — ሁሉም ያለ ቴክኒሺያን ።</p>
+
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔍</div>
+        <h3 data-key="feat-1-title">6-ነጥብ ፍተሻ</h3>
+        <p  data-key="feat-1-desc">RAM፣ TEMP ፋይሎች፣ C: Drive፣ S.M.A.R.T ዲስክ፣ Battery እና Firewall — ሁሉም በአንድ ጠቅ።</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💻</div>
+        <h3 data-key="feat-2-title">ሶፍትዌር vs ሃርድዌር ፍርድ</h3>
+        <p  data-key="feat-2-desc">እያንዳንዱ ችግር SOFTWARE፣ HARDWARE ወይም SECURITY ብሎ ይፈርጃል።</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📊</div>
+        <h3 data-key="feat-3-title">ቀጥታ ስርዓት ሞኒተር</h3>
+        <p  data-key="feat-3-desc">CPU፣ RAM፣ ዲስክ ቦታ እና ኔትወርክ — ሁሉም በየ2.5 ሰኮንዱ ይዘምናሉ።</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3 data-key="feat-4-title">1-ጠቅ ራስ-ሰር ማስተካከያ</h3>
+        <p  data-key="feat-4-desc">TEMP ማጽዳት፣ DNS ማቀዝቀዝ፣ Firewall ማንቃት፣ SFC ጥገና እና App ማዘመን ።</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🤖</div>
+        <h3 data-key="feat-5-title">Gemini AI ጥልቅ ምርምር</h3>
+        <p  data-key="feat-5-desc">Google Gemini 2.5 Flash ፍተሻ ውጤቶቹን ተጠቅሞ ሥር ምክንያት ትንተና ያቀርባል።</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🔐</div>
+        <h3 data-key="feat-6-title">ያለ ሰርቨር ፈቃድ</h3>
+        <p  data-key="feat-6-desc">ፈቃዱ ከ Motherboard UUID ጋር ተቆልፏል — ምንም ሰርቨር አያስፈልግም።</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ HOW IT WORKS ══════════════════ -->
+<section id="how" class="section">
+  <div class="container text-center">
+    <p class="section-label" data-key="sec-how-lbl">ደረጃ-በደረጃ</p>
+    <h2 class="section-title" data-key="sec-how-title">እንዴት ይሰራል?</h2>
+    <p class="section-sub"   data-key="sec-how-sub">3 ደቂቃ ያህል ብቻ ።</p>
+
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <div class="step-num">1</div>
+        <h3 data-key="step-1-title">⬇️ አውርድና ያለ ምዝገባ አሂድ</h3>
+        <p  data-key="step-1-desc">PC_Doctor_AI.exe አውርደው ሁለቴ ጠቅ ያድርጉ።</p>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-num">2</div>
+        <h3 data-key="step-2-title">🔑 Machine ID ቅዳ</h3>
+        <p  data-key="step-2-desc">"Activate Pro" ትርን ክፈቱ። PCD-XXXX-XXXX ቅዱ።</p>
+      </div>
+      <div class="step-card reveal">
+        <div class="step-num">3</div>
+        <h3 data-key="step-3-title">💳 ክፈሉ → ቁልፉን ያድርሱ</h3>
+        <p  data-key="step-3-desc">"PRO ይግዙ" ይጫኑ። Machine ID ፣ ስምዎ እና Transaction Reference ያስቀምጡ።</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PRICING ══════════════════ -->
+<section id="pricing" class="section">
+  <div class="container text-center">
+    <p class="section-label" data-key="sec-pricing-lbl">ዋጋ</p>
+    <h2 class="section-title" data-key="sec-pricing-title">ምርጫዎ ይምረጡ</h2>
+    <p class="section-sub"   data-key="sec-pricing-sub">ፍተሻ ሁሌም ነፃ ። PRO ለሙሉ ራስ-ሰር ማስተካከያ።</p>
+
+    <div class="pricing-grid">
+
+      <!-- Free -->
+      <div class="price-card reveal">
+        <p class="price-tier" data-key="plan-free-tier">ነፃ</p>
+        <h3 class="price-name" data-key="plan-free-name">ነፃ</h3>
+        <p class="price-amount">
+          <span data-key="plan-free-amt">0</span><span class="text-muted" style="font-size:1rem" data-key="plan-free-curr"> ETB</span>
+        </p>
+        <p class="price-desc" data-key="plan-free-desc">ሁሌም ነፃ — ምንም ምዝገባ አያስፈልግም።</p>
+        <ul class="price-features">
+          <li><span class="chk">✓</span><span>6-Point System Health Scan</span></li>
+          <li><span class="chk">✓</span><span>Live CPU / RAM / Disk Monitor</span></li>
+          <li><span class="chk">✓</span><span>Software vs Hardware Fault Detection</span></li>
+          <li><span class="chk">✓</span><span>Scan History (last 10 scans)</span></li>
+          <li><span class="x">✗</span><span class="text-muted">1-Click Auto-Fix Actions</span></li>
+          <li><span class="x">✗</span><span class="text-muted">Gemini AI Deep Diagnosis</span></li>
+        </ul>
+        <a href="downloads/PC_Doctor_AI.exe" download class="btn btn-outline" style="width:100%;justify-content:center" data-key="plan-free-btn">
+          ⬇️ አሁን አውርድ
+        </a>
+      </div>
+
+      <!-- Pro -->
+      <div class="price-card featured reveal">
+        <div class="price-badge">🌟 Most Popular</div>
+        <p class="price-tier" data-key="plan-pro-tier">PRO</p>
+        <h3 class="price-name" data-key="plan-pro-name">Pro Personal</h3>
+        <p class="price-amount">
+          <span data-key="plan-pro-amt">499</span><span class="text-muted" style="font-size:1rem" data-key="plan-pro-curr"> ETB/ዓ.ም</span>
+        </p>
+        <p class="price-desc" data-key="plan-pro-desc">ለ 1 ኮምፒውተር — 1 ዓመት ።</p>
+        <ul class="price-features">
+          <li><span class="chk">✓</span><span>Everything in Free</span></li>
+          <li><span class="chk">✓</span><span>⚡ 1-Click Temp & Cache Cleanup</span></li>
+          <li><span class="chk">✓</span><span>⚡ DNS Flush</span></li>
+          <li><span class="chk">✓</span><span>⚡ Windows Firewall Enable</span></li>
+          <li><span class="chk">✓</span><span>⚡ SFC System Repair (inline)</span></li>
+          <li><span class="chk">✓</span><span>⚡ App Updates via winget</span></li>
+          <li><span class="chk">✓</span><span>🤖 Gemini AI Deep Diagnosis</span></li>
+          <li><span class="chk">✓</span><span>🔴 Live Execution Monitor</span></li>
+        </ul>
+        <button class="btn btn-primary open-modal" style="width:100%;justify-content:center" data-plan="pro" data-key="plan-pro-btn">
+          🚀 PRO ይግዙ
+        </button>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="price-card reveal">
+        <p class="price-tier" data-key="plan-ent-tier">ድርጅት</p>
+        <h3 class="price-name" data-key="plan-ent-name">Enterprise / Office</h3>
+        <p class="price-amount">
+          <span data-key="plan-ent-amt">2,999</span><span class="text-muted" style="font-size:1rem" data-key="plan-ent-curr"> ETB/ዓ.ም</span>
+        </p>
+        <p class="price-desc" data-key="plan-ent-desc">እስከ 15 ኮምፒውተር — ትምህርት ቤቶች፣ ቢሮዎች፣ ሆቴሎች።</p>
+        <ul class="price-features">
+          <li><span class="chk">✓</span><span>Everything in Pro Personal</span></li>
+          <li><span class="chk">✓</span><span>Up to 15 PC activations</span></li>
+          <li><span class="chk">✓</span><span>Priority Telegram Support</span></li>
+          <li><span class="chk">✓</span><span>License transfer on hardware change</span></li>
+        </ul>
+        <button class="btn btn-purple open-modal" style="width:100%;justify-content:center" data-plan="enterprise" data-key="plan-ent-btn">
+          📞 ያነጋግሩን
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PAYMENT ══════════════════ -->
+<section id="payment" class="section">
+  <div class="container text-center">
+    <p class="section-label" data-key="sec-pay-lbl">ክፍያ</p>
+    <h2 class="section-title" data-key="sec-pay-title">እንዴት ይከፈላል?</h2>
+    <p class="section-sub"   data-key="sec-pay-sub">Telebirr ወይም CBE — ቀላል፣ ፈጣን፣ ደህንነቱ የተጠበቀ።</p>
+
+    <div class="payment-box reveal">
+      <div class="payment-methods">
+        <!-- Telebirr -->
+        <div class="pay-method">
+          <div class="pay-logo">📱</div>
+          <strong>Telebirr</strong>
+          <div class="pay-num" id="telebirr-num">0935584154</div>
+          <div class="pay-name">+251 935 584 154 &nbsp;|&nbsp; ስም: PC-Doctor AI</div>
+          <button class="btn btn-outline btn-sm" style="margin-top:10px;width:100%;justify-content:center"
+                  onclick="copyPayNum('0935584154','telebirr-copy')">
+            <span id="telebirr-copy">📋 ቅዳ / Copy</span>
+          </button>
+        </div>
+        <!-- CBE -->
+        <div class="pay-method">
+          <div class="pay-logo">🏦</div>
+          <strong>CBE (Commercial Bank of Ethiopia)</strong>
+          <div class="pay-num" id="cbe-num">1000305096605</div>
+          <div class="pay-name">ስም: PC-Doctor AI</div>
+          <button class="btn btn-outline btn-sm" style="margin-top:10px;width:100%;justify-content:center"
+                  onclick="copyPayNum('1000305096605','cbe-copy')">
+            <span id="cbe-copy">📋 ቅዳ / Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <ol style="text-align:left;padding-left:22px;color:var(--muted);font-size:.93rem;line-height:2;margin-bottom:22px">
+        <li>ከ Telebirr ወይም CBE የ PRO ዋጋ ይላኩ።</li>
+        <li>Transaction Reference ይቀዱ።</li>
+        <li>ከዚህ ታች "PRO ይግዙ" ይጫኑ — ስምዎ፣ ስልኮ፣ Machine ID እና Reference ያስቀምጡ።</li>
+        <li>ቁልፉ ወዲያውኑ በ Telegram ይደርስዎታል።</li>
+      </ol>
+
+      <button class="btn btn-primary btn-lg open-modal" data-plan="pro" style="margin:0 auto;display:flex">
+        🚀 PRO ይዘዙ — 499 ETB
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FAQ ══════════════════ -->
+<section id="faq" class="section">
+  <div class="container text-center">
+    <p class="section-label" data-key="sec-faq-lbl">ጥያቄዎች</p>
+    <h2 class="section-title" data-key="sec-faq-title">ብዙ የሚጠየቁ ጥያቄዎች</h2>
+    <p class="section-sub" style="margin-bottom:36px"> </p>
+
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q"><span data-key="faq-1-q">ፍተሻ ያለ ፈቃድ ይሰራልን?</span><span class="arrow">▼</span></button>
+        <div class="faq-a" data-key="faq-1-a">አዎ! 6-ነጥብ ፍተሻ፣ የቀጥታ ሞኒተር እና ሁሉም ምርመራ ውጤቶች ሁሌም ሙሉ ነፃ ናቸው።</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q"><span data-key="faq-2-q">ፈቃዱ ወዴት ሊሠራ ይችላል?</span><span class="arrow">▼</span></button>
+        <div class="faq-a" data-key="faq-2-a">ፈቃዱ ከ Motherboard UUID ጋር ተቆልፏል — ሌላ ኮምፒውተር ላይ ቢገባ FREE_TRIAL ሁነታ ወደ ያዛቸዋል።</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q"><span data-key="faq-3-q">ያለ ኢንተርኔት ይሰራልን?</span><span class="arrow">▼</span></button>
+        <div class="faq-a" data-key="faq-3-a">አዎ። ሁሉም ፍተሻ፣ Auto-Fix እና ፈቃድ ምዝገባ ያለ ኢንተርኔት ይሰራሉ።</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q"><span data-key="faq-4-q">Admin መብት ያስፈልጋልን?</span><span class="arrow">▼</span></button>
+        <div class="faq-a" data-key="faq-4-a">አዎ — DNS ማቀዝቀዝ፣ Firewall ማንቃት፣ SFC ጥገና Admin መብት ያስፈልጋቸዋል። .exe UAC manifest ስለ ተቀምጠ Windows ወዲያውኑ ይጠይቃል።</div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q"><span data-key="faq-5-q">ኢንተርፊሱ ሁለት ቋንቋ አለው?</span><span class="arrow">▼</span></button>
+        <div class="faq-a" data-key="faq-5-a">አዎ! ሁሉም ምርመራ ውጤቶች፣ ራስ-ሰር ማስተካከያ ማስታወቂያዎች፣ AI ሪፖርቶች ሙሉ ሁለ-ቋንቋ ናቸው — አማርኛ ወይም English ።</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-brand" style="margin-bottom:8px"><span class="icon">🩺</span> PC-Doctor AI</div>
+        <p data-key="footer-desc">ያለ ቴክኒሺያን — AI-powered ስርዓት ጤና ምርምር።</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-key="footer-product">ምርት</h4>
+        <ul>
+          <li><a href="downloads/PC_Doctor_AI.exe" download data-key="footer-dl">⬇ አውርድ</a></li>
+          <li><a href="#pricing"  data-key="footer-pricing">ዋጋ</a></li>
+          <li><a href="#how"      data-key="footer-how">እንዴት</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4 data-key="footer-support">ድጋፍ</h4>
+        <ul>
+          <li><a href="#faq"      data-key="footer-faq">ጥያቄዎች</a></li>
+          <li><a href="https://t.me/PCDoctorAI_ET" target="_blank" rel="noopener" data-key="footer-tg">Telegram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-key="footer-copy">© 2026 PC-Doctor AI — ሁሉም መብቶች የተጠበቁ ናቸው ።</span>
+      <span data-key="footer-made">🇪🇹 Made in Ethiopia</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ══════════════════ ORDER MODAL ══════════════════ -->
+<div id="order-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-h">
+  <div class="modal">
+    <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
+
+    <h2 id="modal-h" data-key="modal-title">🚀 PC-Doctor AI PRO ይዘዙ</h2>
+    <p class="modal-sub" data-key="modal-sub">ከዚህ ታች ያስቀምጡ። ቁልፉ በ Telegram ወይም ስልክ ይደርስዎታል።</p>
+
+    <!-- Payment reminder -->
+    <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px;margin-bottom:20px;font-size:.88rem;line-height:1.9">
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px">
+        <span><strong style="color:var(--accent)">📱 Telebirr:</strong> <span style="font-weight:800;letter-spacing:.04em">0935584154</span> &nbsp;(+251 935 584 154)</span>
+        <button class="btn btn-outline btn-sm" style="padding:4px 12px;font-size:.78rem"
+                onclick="copyPayNum('0935584154','modal-tl-copy')">
+          <span id="modal-tl-copy">📋 ቅዳ</span>
+        </button>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px">
+        <span><strong style="color:var(--accent)">🏦 CBE:</strong> <span style="font-weight:800;letter-spacing:.04em">1000305096605</span> &nbsp;|&nbsp; ስም: PC-Doctor AI</span>
+        <button class="btn btn-outline btn-sm" style="padding:4px 12px;font-size:.78rem"
+                onclick="copyPayNum('1000305096605','modal-cbe-copy')">
+          <span id="modal-cbe-copy">📋 ቅዳ</span>
+        </button>
+      </div>
+      <span style="color:var(--muted)">ከዚህ ሲከፍሉ Transaction Reference ቅዱ።</span>
+    </div>
+
+    <form id="order-form" novalidate>
+
+      <div class="form-group">
+        <label for="order-plan" data-key="modal-plan-lbl">ምርጫ</label>
+        <select id="order-plan">
+          <option value="pro"        data-key="modal-plan-pro">Pro Personal — 499 ETB/ዓ.ም</option>
+          <option value="enterprise" data-key="modal-plan-ent">Enterprise/Office — 2,999 ETB/ዓ.ም (እስከ 15 PC)</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="order-name" data-key="modal-name-lbl">ሙሉ ስም</label>
+        <input id="order-name" type="text" required
+               data-key="modal-name-ph" data-attr="placeholder"
+               placeholder="ለምሳሌ፦ አቤል ተስፋዬ" />
+      </div>
+
+      <div class="form-group">
+        <label for="order-phone" data-key="modal-phone-lbl">ስልክ / Telegram ስም</label>
+        <input id="order-phone" type="text" required
+               data-key="modal-phone-ph" data-attr="placeholder"
+               placeholder="+251 935 584 154 ወይም @username" />
+      </div>
+
+      <div class="form-group">
+        <label for="order-mid" data-key="modal-mid-lbl">Machine ID (PCD-XXXX-XXXX)</label>
+        <input id="order-mid" type="text" required
+               data-key="modal-mid-ph" data-attr="placeholder"
+               placeholder="ከ app ውስጥ ቅዱ"
+               style="font-family:monospace;letter-spacing:.06em" />
+      </div>
+
+      <div class="form-group">
+        <label for="order-ref" data-key="modal-ref-lbl">Transaction Reference (ከ Telebirr/CBE)</label>
+        <input id="order-ref" type="text" required
+               data-key="modal-ref-ph" data-attr="placeholder"
+               placeholder="ለምሳሌ፦ TXN-123456" />
+      </div>
+
+      <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;margin-top:6px"
+              data-key="modal-submit">📋 ትዕዛዙን አዘጋጅ</button>
+    </form>
+
+    <!-- Generated order preview -->
+    <div id="order-preview">
+      <p style="font-size:.82rem;color:var(--muted);margin-bottom:8px">ይህን ወደ Telegram ይላኩ ወይም ቅዱ:</p>
+      <div class="order-box" id="order-text"></div>
+      <div class="order-actions">
+        <button id="send-telegram" class="btn btn-telegram" data-key="modal-tg-btn">📲 በ Telegram ላክ</button>
+        <button id="copy-order"    class="btn btn-outline"  data-key="modal-copy-btn">📋 ዝርዝር ቅዳ</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ TOAST ══════════════════ -->
+<div id="toast">✅ ተቀድቷል!</div>
+
+<script src="script.js"></script>
+</body>
+</html>
